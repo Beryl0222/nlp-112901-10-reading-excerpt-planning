@@ -1,0 +1,135 @@
+{
+  "format": 1,
+  "records": [
+    {
+      "id": "r01",
+      "kind": "edition",
+      "namespace": "alpha",
+      "received_order": 1,
+      "title": "《渡灯》初版节选",
+      "text": "小檀把钥匙递给老林。老林没认出她。他想起去年水涨把木牌藏在灶房。小檀最后说，木牌一直在旧屋。",
+      "references": []
+    },
+    {
+      "id": "r02",
+      "kind": "edition",
+      "namespace": "beta",
+      "received_order": 2,
+      "title": "《渡灯》再版节选",
+      "text": "旧屋的木牌原由守河人留着。小檀递给林伯一把钥匙。林伯这时还不知道她是自己邻居。最终小檀说，去旧屋找。",
+      "references": []
+    },
+    {
+      "id": "r03",
+      "kind": "edition",
+      "namespace": "gamma",
+      "received_order": 3,
+      "title": "独立故事《林间渡》",
+      "text": "另一个小檀是山间守林人，林伯早已把钥匙挂回树上。",
+      "references": []
+    },
+    {
+      "id": "r04",
+      "kind": "question",
+      "namespace": "river-group",
+      "received_order": 4,
+      "title": "讨论题 A",
+      "text": "林伯接钥匙时知不知道递钥匙的是谁？为什么？",
+      "references": [
+        "r01",
+        "r02"
+      ]
+    },
+    {
+      "id": "r05",
+      "kind": "question",
+      "namespace": "river-group",
+      "received_order": 5,
+      "title": "讨论题 B",
+      "text": "最后为什么要回旧屋找木牌？",
+      "references": [
+        "r01",
+        "r02"
+      ]
+    },
+    {
+      "id": "r06",
+      "kind": "reading-progress",
+      "namespace": "novices",
+      "received_order": 6,
+      "title": "新组读到哪里",
+      "text": "只读到小檀递钥匙，没有读到最后的提示。每分钟最多读80字。",
+      "references": [
+        "r02"
+      ]
+    },
+    {
+      "id": "r07",
+      "kind": "reading-progress",
+      "namespace": "returners",
+      "received_order": 7,
+      "title": "老组读到哪里",
+      "text": "读过初版全部节选与其他章节。每分钟最多读120字。",
+      "references": [
+        "r01"
+      ]
+    },
+    {
+      "id": "r08",
+      "kind": "license",
+      "namespace": "alpha",
+      "received_order": 8,
+      "title": "试读许可",
+      "text": "一季每个实际引用字计入上限70字。允许现场两组共读，不许可外发音频。",
+      "references": []
+    },
+    {
+      "id": "r09",
+      "kind": "license",
+      "namespace": "beta",
+      "received_order": 9,
+      "title": "再版试读许可",
+      "text": "开放所给试读的首两句，每次只许在书屋内阅读。",
+      "references": []
+    },
+    {
+      "id": "r10",
+      "kind": "plan",
+      "namespace": "river-group",
+      "received_order": 10,
+      "title": "上周已发的带读资料",
+      "text": "老组发过初版钥匙和灶房一段。新组预告了讨论题B，尚未讨论。",
+      "references": [
+        "r01",
+        "r05",
+        "r07",
+        "r08"
+      ]
+    },
+    {
+      "id": "r11",
+      "kind": "correction",
+      "namespace": "alpha",
+      "received_order": 11,
+      "title": "出版方范围更新",
+      "text": "从周五起初版独立获准的钥匙片段继续用，含灶房的回忆不再允许分发新纸本。",
+      "references": [
+        "r01",
+        "r08",
+        "r10"
+      ]
+    },
+    {
+      "id": "r12",
+      "kind": "session",
+      "namespace": "river-group",
+      "received_order": 12,
+      "title": "本周末合组场次",
+      "text": "甲场留四十秒供现场阅读，书屋内，小檀别名提示可引用但不得预先公布谜底。",
+      "references": [
+        "r06",
+        "r07"
+      ]
+    }
+  ]
+}
